@@ -1,10 +1,10 @@
 # FileTypeIcon control
 
-This component returns the file type icon based on a specified file path or application.
+This control returns the file type icon based on a specified file path or application.
 
-![FileTypeIcon Component Output](https://github.com/SharePoint/sp-dev-fx-controls/blob/dev/assets/FileTypeIcon.png?raw=true)
+![FileTypeIcon control output](./assets/FileTypeIcon.png)
 
-## How to use this component in your solutions
+## How to use this control in your solutions
 
 1. Check that you installed the `@sharepoint/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
@@ -34,7 +34,7 @@ import { FileTypeIcon, ApplicationType, IconType, ImageSize } from "@sharePoint/
 
 ## Implementation
 
-The component can be configured with the following properties:
+The FileTypeIcon control can be configured with the following properties:
 
 | Property | Type | Required | Description |
 | ---- | ---- | ---- | ---- |

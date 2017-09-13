@@ -1,0 +1,58 @@
+# ListView control
+
+This control renders a list view for the given set of items.
+
+![ListView control output](./assets/ListView.png)
+
+## How to use this control in your solutions
+
+1. Check that you installed the `@sharepoint/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+2. Import the following modules to your component:
+
+```TypeScript
+import { ListView, IViewField, SelectionMode } from "@sharePoint/dev-controls-react/lib/ListView";
+```
+
+3. Use the file type icon component in your code as follows:
+
+```TypeScript
+<ListView
+  items={items}
+  viewFields={viewFields}
+  iconFieldName="ServerRelativeUrl"
+  compact={true}
+  selectionMode={SelectionMode.multiple}
+  selection={this._getSelection} />
+```
+
+4. With the `selection` property you can define a method that which gets called when the user selects one or more items in the list view:
+
+```typescript
+private _getSelection(items: any[]) {
+  console.log('Selected items:', items);
+}
+```
+
+## Implementation
+
+The Placeholder control can be configured with the following properties:
+
+| Property | Type | Required | Description |
+| ---- | ---- | ---- | ---- |
+| iconFieldName | string | no | Specify the name of the file URL path which will be used to show the file icon. |
+| items | Array<any> | yes | Items to render in the list view. |
+| viewFields | Array<IViewField> | no | The fields you want to render in the list view. Check the `IViewField` implementation to see which properties you can define. |
+| compact | boolean | no | Boolean value to indicate if the component should render in compact mode. By default this is set to `false`. |
+| selectionMode | SelectionMode | no | Specify if the items in the list view can be selected and how. Options are: none, single, multi. |
+| selection | function | no | Selection event that passes the selected item(s) from the list view. |
+
+The `IViewField` has the following implementation;
+
+| Property | Type | Required | Description |
+| ---- | ---- | ---- | ---- |
+| name | string | yes | Name of the field. |
+| displayName | string | no | Name that will be used as the column title. If not defined, the name property will be used. |
+| linkPropertyName | string | no | Specify the field name that needs to be used to render a link for the current field. |
+| sorting | boolean | no | Specify if you want to enable sorting for the current field. |
+| maxWidth | number | no | Specify the maximum width of the column. |
+| render | function | no | Override how the field has to get rendered. |

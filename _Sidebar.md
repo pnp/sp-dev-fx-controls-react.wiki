@@ -1,1 +1,7 @@
-- Home
+- [Home](./Home)
+- [Getting started](./Getting-started)
+- Controls
+  - [FileTypeIcon](./FileTypeIcon)
+  - [ListView](./ListView)
+  - [Placeholder](./Placeholder)
+  - [SiteBreadcrumb](./SiteBreadcrumb)
