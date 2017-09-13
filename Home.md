@@ -2,6 +2,10 @@
 
 This repository provides developers with a set of reusable React controls that can be used in SharePoint Framework (SPFx) solutions.
 
+## Getting started
+
+Check out how to get started here: [Getting started](./Getting-started).
+
 ## Available controls
 
 The following controls are currently available:
