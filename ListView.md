@@ -40,8 +40,8 @@ The Placeholder control can be configured with the following properties:
 | Property | Type | Required | Description |
 | ---- | ---- | ---- | ---- |
 | iconFieldName | string | no | Specify the name of the file URL path which will be used to show the file icon. |
-| items | Array<any> | yes | Items to render in the list view. |
-| viewFields | Array<IViewField> | no | The fields you want to render in the list view. Check the `IViewField` implementation to see which properties you can define. |
+| items | any[]| yes | Items to render in the list view. |
+| viewFields | IViewField[] | no | The fields you want to render in the list view. Check the `IViewField` implementation to see which properties you can define. |
 | compact | boolean | no | Boolean value to indicate if the component should render in compact mode. By default this is set to `false`. |
 | selectionMode | SelectionMode | no | Specify if the items in the list view can be selected and how. Options are: none, single, multi. |
 | selection | function | no | Selection event that passes the selected item(s) from the list view. |
