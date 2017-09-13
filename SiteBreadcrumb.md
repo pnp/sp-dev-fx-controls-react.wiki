@@ -10,7 +10,7 @@ This component returns a breadcrumb control based on the current location.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { SiteBreadcrumb } from "@sharePoint/dev-controls/SiteBreadcrumb";
+import { SiteBreadcrumb } from "@sharePoint/dev-controls-react/SiteBreadcrumb";
 ```
 
 3. Use the file type icon component in your code as follows:
