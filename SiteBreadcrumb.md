@@ -1,0 +1,28 @@
+# Site breadcrumb component
+
+This component returns a breadcrumb control based on the current location.
+
+**[IMAGE_PLACEHOLDER]**
+
+## How to use this component in your solutions
+
+1. Check that you installed the `@sharepoint/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+2. Import the following modules to your component:
+
+```TypeScript
+import { SiteBreadcrumb } from "@sharePoint/dev-controls/SiteBreadcrumb";
+```
+
+3. Use the file type icon component in your code as follows:
+
+```TypeScript
+<SiteBreadcrumb context={this.props.context} />
+```
+
+## Implementation
+
+The component can be configured with the following properties:
+
+| Property | Type | Required | Description |
+| ---- | ---- | ---- | ---- |
+| context | WebPartContext OR ApplicationCustomizerContext | yes | Pass the context of your web part or application customizer extension. |
