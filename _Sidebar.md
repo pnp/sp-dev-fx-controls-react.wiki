@@ -1,6 +1,6 @@
 - [Home](./Home)
 - [Getting started](./Getting-started)
-- Controls
+- Components
   - [FileTypeIcon](./FileTypeIcon)
   - [ListView](./ListView)
   - [Placeholder](./Placeholder)

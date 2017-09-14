@@ -1,16 +1,16 @@
-# FileTypeIcon control
+# FileTypeIcon component
 
-This control returns the file type icon based on a specified file path or application.
+This component returns the file type icon based on a specified file path or application.
 
-![FileTypeIcon control output](./assets/FileTypeIcon.png)
+![FileTypeIcon component output](./assets/FileTypeIcon.png)
 
-## How to use this control in your solutions
+## How to use this component in your solutions
 
-1. Check that you installed the `@sharepoint/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+1. Check that you installed the `@pnp/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { FileTypeIcon, ApplicationType, IconType, ImageSize } from "@sharePoint/dev-controls-react/lib/FileTypeIcon";
+import { FileTypeIcon, ApplicationType, IconType, ImageSize } from "@pnp/dev-controls-react/lib/FileTypeIcon";
 ```
 
 3. Use the file type icon component in your code as follows:
@@ -34,7 +34,7 @@ import { FileTypeIcon, ApplicationType, IconType, ImageSize } from "@sharePoint/
 
 ## Implementation
 
-The FileTypeIcon control can be configured with the following properties:
+The FileTypeIcon component can be configured with the following properties:
 
 | Property | Type | Required | Description |
 | ---- | ---- | ---- | ---- |

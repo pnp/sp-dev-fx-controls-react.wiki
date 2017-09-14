@@ -1,16 +1,16 @@
-# Placeholder control
+# Placeholder component
 
-This control renders a placeholder which can be used to show a message that the web part still has to be configured.
+This component renders a placeholder which can be used to show a message that the web part still has to be configured.
 
-![Placeholder control output](./assets/Placeholder.png)
+![Placeholder component output](./assets/Placeholder.png)
 
-## How to use this control in your solutions
+## How to use this component in your solutions
 
-1. Check that you installed the `@sharepoint/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+1. Check that you installed the `@pnp/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { Placeholder } from "@sharePoint/dev-controls-react/lib/Placeholder";
+import { Placeholder } from "@pnp/dev-controls-react/lib/Placeholder";
 ```
 
 3. Use the file type icon component in your code as follows:
@@ -35,7 +35,7 @@ private _onConfigure() {
 
 ## Implementation
 
-The placeholder control can be configured with the following properties:
+The placeholder component can be configured with the following properties:
 
 | Property | Type | Required | Description |
 | ---- | ---- | ---- | ---- |

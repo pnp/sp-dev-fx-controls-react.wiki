@@ -1,16 +1,16 @@
-# ListView control
+# ListView component
 
-This control renders a list view for the given set of items.
+This component renders a list view for the given set of items.
 
-![ListView control output](./assets/ListView.png)
+![ListView component output](./assets/ListView.png)
 
-## How to use this control in your solutions
+## How to use this component in your solutions
 
-1. Check that you installed the `@sharepoint/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
+1. Check that you installed the `@pnp/dev-controls` dependency. Check out The [getting started](./Getting-started) page for more information about installing the dependency.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { ListView, IViewField, SelectionMode } from "@sharePoint/dev-controls-react/lib/ListView";
+import { ListView, IViewField, SelectionMode } from "@pnp/dev-controls-react/lib/ListView";
 ```
 
 3. Use the file type icon component in your code as follows:
@@ -35,7 +35,7 @@ private _getSelection(items: any[]) {
 
 ## Implementation
 
-The Placeholder control can be configured with the following properties:
+The Placeholder component can be configured with the following properties:
 
 | Property | Type | Required | Description |
 | ---- | ---- | ---- | ---- |
