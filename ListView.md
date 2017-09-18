@@ -10,7 +10,7 @@ This component renders a list view for the given set of items.
 2. Import the following modules to your component:
 
 ```TypeScript
-import { ListView, IViewField, SelectionMode } from "@pnp/dev-controls-react/lib/ListView";
+import { ListView, IViewField, SelectionMode } from "@pnp/spfx-controls-react/lib/ListView";
 ```
 
 3. Use the file type icon component in your code as follows:

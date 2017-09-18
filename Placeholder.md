@@ -10,7 +10,7 @@ This component renders a placeholder which can be used to show a message that th
 2. Import the following modules to your component:
 
 ```TypeScript
-import { Placeholder } from "@pnp/dev-controls-react/lib/Placeholder";
+import { Placeholder } from "@pnp/spfx-controls-react/lib/Placeholder";
 ```
 
 3. Use the file type icon component in your code as follows:

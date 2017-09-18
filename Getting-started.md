@@ -2,12 +2,12 @@
 
 ## Installation
 
-To get started you have to install the following dependency to your project: `@pnp/dev-controls-react`.
+To get started you have to install the following dependency to your project: `@pnp/spfx-controls-react`.
 
 Enter the following command to install the dependency to your project:
 
 ```
-npm install @pnp/dev-controls-react --save --save-exact
+npm install @pnp/spfx-controls-react --save --save-exact
 ```
 
 ## Next Steps
