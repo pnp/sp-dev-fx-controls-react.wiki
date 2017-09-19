@@ -54,5 +54,6 @@ The `IViewField` has the following implementation;
 | displayName | string | no | Name that will be used as the column title. If not defined, the name property will be used. |
 | linkPropertyName | string | no | Specify the field name that needs to be used to render a link for the current field. |
 | sorting | boolean | no | Specify if you want to enable sorting for the current field. |
+| maxWidth | number | no | Specify the minimum width of the column. |
 | maxWidth | number | no | Specify the maximum width of the column. |
 | render | function | no | Override how the field has to get rendered. |
