@@ -14,3 +14,5 @@ The following components are currently available:
 - [ListView](./ListView) (List view component)
 - [Placeholder](./Placeholder) (Component that can be used to show an initial placeholder if the web part has to be configured)
 - [SiteBreadcrumb](./SiteBreadcrumb) (Breadcrumb component)
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-controls-react/wiki)

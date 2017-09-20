@@ -13,3 +13,5 @@ npm install @pnp/spfx-controls-react --save --save-exact
 ## Next Steps
 
 Once you installed the dependency you can start using the components in your solution. Go to the homepage of the wiki to get an overview of all the available components: [home](./Home).
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-controls-react/wiki/GettingStarted)

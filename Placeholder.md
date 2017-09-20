@@ -45,3 +45,5 @@ The placeholder component can be configured with the following properties:
 | iconName | string | yes | The name of the icon that will be used in the placeholder. This is the same name as you can find on the Office UI Fabric icons page: [Office UI Fabric icons](https://dev.office.com/fabric#/styles/icons). For example: `Page` or `Add`. |
 | iconText | string | yes | Heading text which is displayed next to the icon. |
 | onConfigure | function | no | onConfigure handler for the button. The button is optional. |
+
+![](https://telemetry.sharepointpnp.com/sp-dev-fx-controls-react/wiki/Placeholder)
