@@ -13,7 +13,7 @@ This component renders a placeholder which can be used to show a message that th
 import { Placeholder } from "@pnp/spfx-controls-react/lib/Placeholder";
 ```
 
-3. Use the file type icon component in your code as follows:
+3. Use the `Placeholder` component in your code as follows:
 
 ```TypeScript
 <Placeholder

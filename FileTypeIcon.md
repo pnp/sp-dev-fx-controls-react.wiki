@@ -13,7 +13,7 @@ This component returns the file type icon based on a specified file path or appl
 import { FileTypeIcon, ApplicationType, IconType, ImageSize } from "@pnp/spfx-controls-react/lib/FileTypeIcon";
 ```
 
-3. Use the file type icon component in your code as follows:
+3. Use the `FileTypeIcon` component in your code as follows:
 
 ```TypeScript
 /* Showing the icons font */

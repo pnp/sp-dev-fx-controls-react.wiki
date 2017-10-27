@@ -14,7 +14,7 @@ This component returns a breadcrumb based on the current location.
 import { SiteBreadcrumb } from "@pnp/spfx-controls-react/lib/SiteBreadcrumb";
 ```
 
-3. Use the file type icon component in your code as follows:
+3. Use the `SiteBreadcrumb` component in your code as follows:
 
 ```TypeScript
 <SiteBreadcrumb context={this.props.context} />

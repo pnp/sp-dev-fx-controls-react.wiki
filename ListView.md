@@ -13,7 +13,7 @@ This component renders a list view for the given set of items.
 import { ListView, IViewField, SelectionMode } from "@pnp/spfx-controls-react/lib/ListView";
 ```
 
-3. Use the list view component in your code as follows:
+3. Use the `ListView` component in your code as follows:
 
 ```TypeScript
 <ListView
